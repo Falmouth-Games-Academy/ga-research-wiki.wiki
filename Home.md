@@ -17,6 +17,8 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Language Protection by Trademark Ill advised]]
 * [[When does a physical system compute?]]
 
+## COMP139: Game Architecture 
+
 ## COMP210: Interfaces and Interaction
 
 * [[Main page|Interfaces-And-Interaction]]
