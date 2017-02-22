@@ -18,7 +18,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[When does a physical system compute?]]
 
 ## COMP130: Game Architecture 
-*
+* [[When and Why Your Code Starts to Smell Bad.]]
 
 
 ## COMP210: Interfaces and Interaction
