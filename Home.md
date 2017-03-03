@@ -20,7 +20,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 ## COMP130: Game Architecture 
 * [[When and Why Your Code Starts to Smell Bad.]]
 * [[What Should We Teach New Software Developers? Why?]]
-*[[GPU Computing]]
+* [[GPU Computing]]
 
 ## COMP210: Interfaces and Interaction
 
