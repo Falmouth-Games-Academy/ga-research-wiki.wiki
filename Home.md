@@ -37,3 +37,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Lighting]]
 * [[Particle Effects]]
 * [[Perlin Noise]]
+
+## COMP250: Artificial Intelligence
+
+* [[Boids and Flocking Behaviours]]
