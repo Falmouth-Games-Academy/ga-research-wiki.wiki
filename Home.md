@@ -22,8 +22,6 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[What Should We Teach New Software Developers? Why?]]
 * [[GPU Computing]]
 
-## COMP160: Software Engineering
-
 ## COMP210: Interfaces and Interaction
 
 * [[Main page|Interfaces-And-Interaction]]
