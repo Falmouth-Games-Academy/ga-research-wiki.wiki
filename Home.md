@@ -21,6 +21,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[When and Why Your Code Starts to Smell Bad.]]
 * [[What Should We Teach New Software Developers? Why?]]
 * [[GPU Computing]]
+* [[Making the Mainstream Accessible: Redefining the Game.]]
 
 ## COMP210: Interfaces and Interaction
 
