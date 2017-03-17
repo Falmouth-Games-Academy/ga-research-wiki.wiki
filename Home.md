@@ -23,6 +23,9 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[GPU Computing]]
 * [[Making the Mainstream Accessible: Redefining the Game.]]
 
+## COMP160: Software Engineering
+* [[Game Accessibility Guidelines]]
+
 ## COMP210: Interfaces and Interaction
 
 * [[Main page|Interfaces-And-Interaction]]
