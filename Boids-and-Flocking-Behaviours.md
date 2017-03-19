@@ -4,7 +4,10 @@ Reynolds boid model uses a generalization of the particle system model proposed 
 
 There are three rules boids need to follow to simulate a flock. These rules are alignment with other boids in the flock, cohesion with the flock and separation from other boids.
 
-###References:
+A potential issue with Reynolds model is that it was developed in 1987. In Reynold's model the boids follow the three rules and that determines their behaviour. The behaviour, in this model, is the boids direction and velocity. 
+In comparison, a more recent model is Jiang et al's. They propose a similar model for multi-agents \cite{Jiang08}. In this model there are still rules for the agents to follow. However, the agents have a hierarchy or dominance that gives them different synchronizations. Each agent has a local perception of nearby agents and it's behaviour is influenced by the social ranks of the surrounding agents. This is called diffusion as each multi-object begins with it's own before that is altered as time passes. 
+
+### References:
 [Reynolds - Flocks, herds and schools: A distributed behavioral model](http://dl.acm.org/citation.cfm?id=37406)  
 [Reeves - Particle Systems—a Technique for Modeling a Class of Fuzzy Objects](http://dl.acm.org/citation.cfm?id=357320)  
 Amkraut - Motion studies for a work in progress entitled `Eurnythmy'  
