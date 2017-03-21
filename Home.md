@@ -22,6 +22,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[What Should We Teach New Software Developers? Why?]]
 * [[GPU Computing]]
 * [[Making the Mainstream Accessible: Redefining the Game.]]
+* [[A Quick Overview on How the Gaming Industry Has Adapted in Relation to the Hearing-Impaired Population.]]
 
 ## COMP160: Software Engineering
 * [[Game Accessibility Guidelines]]
