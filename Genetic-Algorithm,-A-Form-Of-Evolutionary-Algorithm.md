@@ -12,3 +12,5 @@
 <li>Mutation - A small portion of new individuals will have their bits flipped in order to maintain diversity and induce a random walk through the search space.</li>
 <li>Steps 2-4 are repeated until the best individual is deemed good enough.</li>
 </ol>
+
+<a href = "https://www.doc.ic.ac.uk/~nd/surprise_96/journal/vol1/hmw/article1.html#introduction">Source</a>
