@@ -53,7 +53,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 ## Meet the lecturers
 The staff at the university have published many papers on many subjects.  If any of the subjects are of particular interest to students then the authors below can be easily contacted to discuss further.
 
-(I've only added BSc Computing for games lecturers so far - Except for you Al? Can't find you on the games academy staff? Feel free to add your own lecturers)
+(I've only added year one BSc Computing for games lecturers so far - Except for you Al? Can't find you on the games academy staff? Feel free to add your own lecturers)
 
 * [[Dr Michael Scott]]
 * [[Dr Edward Powley]]
