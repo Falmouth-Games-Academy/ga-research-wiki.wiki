@@ -49,3 +49,9 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 ## COMP250: Artificial Intelligence
 
 * [[Boids and Flocking Behaviours]]
+
+## Meet the lecturers
+The staff at the university have published many papers on many subjects.  If any of the subjects are of particular interest to students then the authors below can be easily contacted to discuss further.
+
+* [[Dr Edward Powley]]
+* [[Dr Michael Scott]]
