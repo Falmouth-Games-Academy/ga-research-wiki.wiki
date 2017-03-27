@@ -6,3 +6,5 @@ He is also an independent game developer, with particular interest in the emerge
 
 [Academic homepage](http://www.orangehelicopter.com/academic/)
 
+[University profile with further links](https://www.falmouth.ac.uk/content/dr-edward-powley)
+
