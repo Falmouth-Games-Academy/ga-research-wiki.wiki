@@ -25,6 +25,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[A Quick Overview on How the Gaming Industry Has Adapted in Relation to the Hearing-Impaired Population.]]
 * [[Genetic Algorithm, A Form Of Evolutionary Algorithm]]
 * [[A collection of A* pathfinding links]]
+* [[Methods for facial reconstruction in digital games]]
 
 ## COMP160: Software Engineering
 * [[Game Accessibility Guidelines]]
