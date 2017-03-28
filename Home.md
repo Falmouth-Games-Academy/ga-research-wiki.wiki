@@ -55,8 +55,8 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 
 * [[Ddos attacks]]
 
-## Meet the lecturers
-The staff at the university have published many papers on many subjects.  If any of the subjects are of particular interest to students then the authors below can be easily contacted to discuss further.
+## Meet the lecturers/read their work!
+The staff at the university have worked in nearly every corner of the industry, and published many papers on many subjects.  Look into their specialisms.  If any of the subjects are of particular interest to you, then remember we are each paying Falmouth University a lot of money to learn from them, so find the time and talk to them!
 
 (I've only added year one BSc Computing for games lecturers so far - Except for you Al? Can't find you on the games academy staff? Feel free to add your own lecturers)
 
