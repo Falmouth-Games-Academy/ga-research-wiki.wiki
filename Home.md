@@ -48,6 +48,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 
 ## COMP250: Artificial Intelligence
 * [[Boids and Flocking Behaviours]]
+* [[Behaviour trees]]
 
 ## COMP260: Distributed systems
 
