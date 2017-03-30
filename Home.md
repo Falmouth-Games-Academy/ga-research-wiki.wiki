@@ -57,7 +57,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 ## COMP260: Distributed systems
 
 * [[Ddos attacks]]
-
+* [[Honey pots]]
 ## Meet the lecturers/read their work!
 The staff at the university have worked in nearly every corner of the industry, and published many papers on many subjects.  Look into their specialisms.  If any of the subjects are of particular interest to you, then remember we are each paying Falmouth University a lot of money to learn from them, so find the time and talk to them!
 
