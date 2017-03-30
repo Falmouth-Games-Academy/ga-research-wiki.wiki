@@ -51,6 +51,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Boids and Flocking Behaviours]]
 * [[Behaviour trees]]
 * [[Deepmind]]
+* [[Evolutionary AI]]
 * [[General Research]]
 
 ## COMP260: Distributed systems
