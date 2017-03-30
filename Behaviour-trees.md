@@ -9,6 +9,9 @@ They're a bit older now but some of the first one one behaviour trees
 
 (Tom Easterbrook) Reading this paper it talked about how NPCs controlled by a finite state machine have a pre determined number of states. It means they can only react a certain amount of ways or in a certain amount of situations. So to help create the illusion on intelligence they use randomness. I think in games this can sometimes create annoying AI that does something you dont want it to do or does something at the wrong time.
 
+(Maddie) I've not watched it yet but there's [a GDC talk](http://www.gdcvault.com/play/1014496/Using-Randomness-in-AI-Both) on using randomness in AI that might be interesting?
+Also I read that you can [use random seeds in neural networks](https://www.researchgate.net/profile/Robert_Dorsey/publication/222477189_Toward_global_optimization_of_neural_networks_A_comparison_of_the_genetic_algorithm_and_backpropagation/links/0c960516e984aa7b54000000.pdf) and there's an AI technique called a Random Forest so randomness seems to be used a lot in AI. With behaviour trees you could probably localize the randomness to one branch that way you're more likely to get a logical behaviour?
+
 (Warwick) This is a cool one if you like evolutionary algorithms.
 
 [Evolutionary Behavior Tree Approaches for Navigating Platform Games](http://ieeexplore.ieee.org/document/7435292/)
