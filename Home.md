@@ -26,6 +26,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Genetic Algorithm, A Form Of Evolutionary Algorithm]]
 * [[A collection of A* pathfinding links]]
 * [[History and methods of digital facial replication]]
+* [[Can you program ethics into a self-driving car?]]
 
 ## COMP160: Software Engineering
 * [[Game Accessibility Guidelines]]
