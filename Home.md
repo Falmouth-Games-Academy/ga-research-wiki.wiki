@@ -51,6 +51,8 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Boids and Flocking Behaviours]]
 * [[Behaviour trees]]
 * [[Deepmind]]
+* [[General Research]]
+
 ## COMP260: Distributed systems
 
 * [[Ddos attacks]]
