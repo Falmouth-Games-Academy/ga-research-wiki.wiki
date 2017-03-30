@@ -3,3 +3,5 @@ This article talks about how Deepmind is now working with Blizzards Startcraft t
 
 (Dean Harland) [Chess](http://www.telegraph.co.uk/science/2017/03/14/can-solve-chess-problem-holds-key-human-consciousness/)
 This is a great brain puzzler for anyone wanting to try and complete a brain tease that computers cannot. It discusses that computer automatically calculates failure as it does not have the broad thinking of a human.
+
+(Emiljano Kurbiba) God I love this research, in this article on [AlphaGO](https://www.theguardian.com/technology/2016/feb/16/demis-hassabis-artificial-intelligence-deepmind-alphago) by the guardian showcases DeepMind to achieve something akin to human intuition by playing the traditional Chinese game 'GO'. It's fascinating because this game is considered to have an infinite amount of combinations and the way it is done is by having including their own advanced reinforcement learning that deals with predictions of such. In a sense AlphaGO studies whats important on the board right at that very moment of playing rather than just using logic to beat a player 1 Million moves ahead of him.
