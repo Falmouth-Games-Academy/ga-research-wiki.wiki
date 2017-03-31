@@ -44,6 +44,4 @@ http://www.aaai.org/Papers/AIIDE/2007/AIIDE07-017.pdf
 
 http://www.cs.cmu.edu/afs/cs.cmu.edu/Web/People/maxim/files/hsplanguide_icaps05ws.pdf
 
-
-
-
+* [[Home]]
