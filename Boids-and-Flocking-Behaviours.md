@@ -12,3 +12,5 @@ In comparison, a more recent model is Jiang et al's. They propose a similar mode
 [Reeves - Particle Systems—a Technique for Modeling a Class of Fuzzy Objects](http://dl.acm.org/citation.cfm?id=357320)  
 Amkraut - Motion studies for a work in progress entitled `Eurnythmy'  
 [Birt - Evolving Boids: Incorporating Machine Learning into Artificial Life](http://dl.acm.org/citation.cfm?id=771908)
+
+* [[Home]]
