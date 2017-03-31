@@ -1,5 +1,7 @@
 # TCP Network Security
-	Internet security is a hot topic in today’s technical society, and many researchers are always looking into new ways to break and make this security. Though ethically questionable releasing methods for hacking into devices using TCP could also be used to prevent these attacks. The following papers look into these security issues.
+
+
+Internet security is a hot topic in today’s technical society, and many researchers are always looking into new ways to break and make this security. Though ethically questionable releasing methods for hacking into devices using TCP could also be used to prevent these attacks. The following papers look into these security issues.
 
 ## TCP
 The following three papers concentrate around the traditional TCP networking methods and the security issues that come with it. Namely predictable sequence numbers and hijacking sessions on a device with malware present.
