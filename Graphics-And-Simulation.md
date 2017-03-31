@@ -34,3 +34,5 @@ In this report he explores the possibility of a state preserving particle system
 ##Perlin Noise pixel shaders
 In this paper they use Perlin Noise to generate procedural shading for high resolution textures in openGL, the paper also goes into depth about the performance of the procedural shader with different graphics hardware. Having Real-time procedural shading makes videogames richer and more realistic as the modelers can use solid textures to seamlessly simulate sculptures of wood and stone etc. In the paper they have generated the Perlin Noise function as both a CPU and GPU process.
 Link:http://www.csee.umbc.edu/~olano/s2001c24/ch10c.pdf
+
+* [[Home]]
