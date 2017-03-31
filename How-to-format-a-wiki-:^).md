@@ -1,6 +1,9 @@
 # Please enter your views on the best way to edit a wiki.
 
-**1. Remember to link your article at the home page and back to the home page.**
+1. Remember to link your article at the home page and back to the home page.
+
+2. Make sure to include hyperlinks to relevant articles or citations to work you are referring to. URL links can be added by using \<Your Link Here\>
 
 
-**2. Make sure to include hyperlinks to relevant articles or citations to work you are referring to. URL links can be added by using \<Your Link Here\> **
+
+* [[Home]]
