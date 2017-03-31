@@ -40,3 +40,5 @@ Similar to the other papers this paper proposes a method of creating shader LOD 
 Pathak describes in this paper, the different methods, languages and terms used in graphics programming. A good place to start for someone looking to engage in the more technical side of 3D or 2D rendering. Many things are covered from a language like GLSL to the hardwares graphics pipeline. This paper is a nice summary that covers the basics that one could refer back to when working on shaders.
 
 [Web link](http://ieeexplore.ieee.org/document/6832355/)
+
+* [[Home]]
