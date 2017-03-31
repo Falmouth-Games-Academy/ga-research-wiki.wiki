@@ -40,3 +40,6 @@ This project is a good cause, here they are attempting to use a VR interface to 
 This paper shows another use for VR, the study of archeology. The VR headset is used to aid the researchers in their effort to understand our history, a 3D model of digsites and/or temples are created to allow the researchers to study the ruins without worrying about damaging the environment around them. The key here is to allow the archaeologists greater access to both VR and in turn the locations they wish to study. This could be implemented for underwater study also. Doing this would only require reference photos to create a 3D environment for them to explore, without the extra costs of sending people to these locations.
 
 [Web link](http://doi.acm.org/10.1145/2617841.2617845)
+
+
+* [[Home]]
