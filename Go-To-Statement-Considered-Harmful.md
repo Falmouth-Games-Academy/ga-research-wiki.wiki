@@ -25,3 +25,5 @@ If you look at the date of this paper (1968) I highly doubt there were any debug
 [3] Frank Rubin (March 1987). ""GOTO Considered Harmful" Considered Harmful" (https://web.archive.org/web/20090320002214/http://www.ecn.purdue.edu/ParaMount/papers/rubin87goto.pdf). Communications of the ACM. 30 (3): 195–196. doi:10.1145/214748.315722. Archived from the original (PDF) on March 20, 2009.<br/>
 [4] Donald Moore; Chuck Musciano; Michael J. Liebhaber; Steven F. Lott; Lee Starr (May 1987). "" 'GOTO Considered Harmful' Considered Harmful" Considered Harmful?" (http://cacm.acm.org/magazines/1987/5/10097-acm-forum/abstract). Communications of the ACM. 30 (5): 351–355. doi:10.1145/22899.315729.<br/>
 [5] Eric A. Meyer. "Considered harmful essays considered harmful". http://meyerweb.com/eric/comment/chech.html<br/>
+
+* [[Home]]
