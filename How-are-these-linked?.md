@@ -22,3 +22,5 @@ The second paper talks about if flowcharts are actually useful within a groups w
 The third paper proposes a faster method for checking the distance between irregular objects such as character models, useful for the gaming industry. 
 
 The final paper speaks on the use of Go To statements and how they prevent the work from being maintainable and adaptable across multiple iterations.
+
+* [[Home]]
