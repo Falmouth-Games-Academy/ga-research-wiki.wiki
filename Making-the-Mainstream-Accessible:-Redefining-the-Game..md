@@ -13,3 +13,5 @@ AudioQuake is part of the AGRIP project [3] which aims for games, not only playa
 [3] Atkinson, M.T. and Gucukoglu, S. (2003 - 2012). “AGRIP Project”. AGRIP Project [Online]. Available: http://agrip.org.uk. [Accessed: March, 12, 2017].
 
 [4] Atkinson, M.T. and MACHIN, C.H.C., 2009. "Proof-of-concept 3D level creation tool for blind gamers." California State University, Northridge Center on Disabilities' 24th Annual International Technology and Persons with Disabilities Conference (CSUN 2009), 16-21 March, Los Angeles, CA
+
+* [[Home]]
