@@ -10,3 +10,5 @@ Blinn refers to Phong's model as a more realistic model and says it improves the
 [Texture and Reflection in Computer Generated Images - Blinn and Newell](http://doi.acm.org.ezproxy.falmouth.ac.uk/10.1145/360349.360353)  
 [Models of Light Reflection for Computer Synthesized Pictures - Blinn](http://doi.acm.org.ezproxy.falmouth.ac.uk/10.1145/965141.563893)  
 [Anisotropic Reflection Models - Kajiya](http://doi.acm.org.ezproxy.falmouth.ac.uk/10.1145/325165.325167) 
+
+* [[Home]]
