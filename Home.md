@@ -6,6 +6,7 @@ Students, this is **your** wiki! Feel free to add, organise, edit and remove mat
 
 If you do not have permission to edit this wiki, please contact Ed or Michael via email or Slack.
 
+* [[How to format a wiki :^)]]
 ## COMP110: Principles of Computing
 
 * [[Main page|Principles-Of-Computing]]
