@@ -9,3 +9,5 @@ In a large program where there are multiple files, global variables will not be 
 
 
 [1]W. Wulf, Mary Shaw, “Global variable considered harmful”, ACM SIGPLAN Notices, Volume 8 Issue 2, February 1973, Pages 28 - 34 
+
+* [[Home]]
