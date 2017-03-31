@@ -4,6 +4,8 @@
 
 2. Make sure to include hyperlinks to relevant articles or citations to work you are referring to. URL links can be added by using the following syntax\<Your Link Here\>
 
+3. Create one section for your chosen research area, and not for every paper.
+
 
 
 * [[Home]]
