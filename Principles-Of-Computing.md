@@ -13,3 +13,5 @@ Welcome to the comp110-journal wiki!
 [[How are these linked|How-are-these-linked?]]
 
 [[Global Variables Harmful|Global-Variables-Harmful?]]
+
+* [[Home]]
