@@ -1,0 +1,1 @@
+# Please enter your views on the best way to edit a wiki.
