@@ -18,3 +18,5 @@ Also I read that you can [use random seeds in neural networks](https://www.resea
 
 It develops a behaviour tree for your AI on its own. 
 I think Sven one of the AI researchers also has a paper on this, but I'm not sure. does anyone know if he does? or if we were seeing cutting edge research from him in his guest lecture.
+
+* [[Home]]
