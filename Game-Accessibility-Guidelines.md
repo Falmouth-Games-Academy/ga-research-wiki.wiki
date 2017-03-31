@@ -13,3 +13,5 @@ Each of the impairments is separated into it's own group as follows:
 
 With each grouping having basic, intermediate and advanced requirements.
 The website I have found listing many different requirements can be found here with a [full list]{http://gameaccessibilityguidelines.com/full-list}. These were created by Barrie Ellis the director of the GAG along with Gareth Ford-Williams, Lynsey Graham, Dimitris Grammenos, Ian Hamilton, Ed Lee, Jake Manion and Thomas Westin. 
+
+* [[Home]]
