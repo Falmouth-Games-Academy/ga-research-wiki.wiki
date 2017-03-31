@@ -18,3 +18,5 @@ Mental - Home VR experience such as the Oculus Rift.
 Key Element 3: Sensory Feedback, this discusses the importance of providing feedback for the player using the VR system and virtual environment, without this element you are not achieving immersion. It taught me that I could use features like body positioning to make the player aware where he/she is in the virtual world, I will use this for my project when the player is losing points due to movement I could use haptic feedback to make them aware of the loss of points.
 
 Key Element 4: Interactivity, this explained the importance of interactivity, without it a VR experience would be null, and while the writers explained that you do not need 3D graphics for interactivity it got me exploring more and more ways of achieving immersion. 
+
+* [[Home]]
