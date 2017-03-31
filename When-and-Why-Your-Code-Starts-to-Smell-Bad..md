@@ -10,3 +10,5 @@ The evolution of software is often blamed for the existence of bad code smells, 
 M. Tufano; F. Palomba; G. Bavota; R. Oliveto; M. Di Penta; A. De Lucia; D. Poshyvanyk, _"When and Why Your Code Starts to Smell Bad (and Whether the Smells Go Away),"_ in IEEE Transactions on Software Engineering , vol.PP, no.99, pp.1-1
 
 [1] Ward Cunningham. 1992. _"The WyCash portfolio management system. In Addendum to the proceedings on Object-oriented programming systems, languages, and applications" (Addendum) (OOPSLA '92),_ Jerry L. Archibald and Mark C. Wilkes (Eds.). ACM, New York, NY, USA, 29-30. 
+
+* [[Home]]
