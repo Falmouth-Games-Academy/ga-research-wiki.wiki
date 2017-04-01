@@ -32,6 +32,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 ## COMP160: Software Engineering
 * [[Game Accessibility Guidelines]]
 * [[GPU Computing]]
+* [[Game Localisation]]
 
 ## COMP210: Interfaces and Interaction
 
