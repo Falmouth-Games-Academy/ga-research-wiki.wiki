@@ -1,0 +1,1 @@
+There are several sets of guidlines for localisation of software, the most popular being LISA by the Globalization and Localization Association. They are not enforced however, just suggested methods which will help the software to be successful [https://www.gala-global.org/resources/industry-standards].
