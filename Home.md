@@ -26,7 +26,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[A Quick Overview on How the Gaming Industry Has Adapted in Relation to the Hearing-Impaired Population.]]
 * [[Genetic Algorithm, A Form Of Evolutionary Algorithm]]
 * [[A collection of A* pathfinding links]]
-* [[History and methods of digital facial replication]]
+* [[The history of digital facial replication including methods used and problems that arose]]
 * [[Can you program ethics into a self-driving car?]]
 * [[Dead Reckoning]]
 * [Benefits and risks of Artificial Intelligence](https://github.com/Falmouth-Games-Academy/ga-research-wiki/wiki/COMP130-AI:-Bene%EF%AC%81ts-and-risks-of-Arti%EF%AC%81cial-Intelligence)
