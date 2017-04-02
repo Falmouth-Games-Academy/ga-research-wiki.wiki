@@ -2,7 +2,7 @@ D. Kim and S. B. Cho developed an EEG-based BCI system that controls a 3D racing
 In the pre-processing, spacial filters are used to increase the accuracy of the car driving and the high-pass filter cuts off frequency less than 0.1 Hz. Feature extraction removes redundant information and extracts all the interesting and useful information. This information then goes through a linear classification system then goes to the control session which controls the range of steering and acceleration of the car in the game. 
 
 ![Figure 1. The shared vehicle control system configuration. ](https://github.com/JonnyMarx98/comp130-journal/blob/master/TORCS_BCI.PNG)
-
+Figure 1. The shared vehicle control system configuration. [1]
 ## References
 [1] <http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?arnumber=6975894>
 
