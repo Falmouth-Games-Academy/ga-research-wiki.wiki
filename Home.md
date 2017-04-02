@@ -60,6 +60,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Deepmind]]
 * [[Evolutionary AI]]
 * [[General Research]]
+* [[The Future of AI]]
 
 ## COMP260: Distributed systems
 
