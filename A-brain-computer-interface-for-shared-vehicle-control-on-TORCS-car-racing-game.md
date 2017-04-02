@@ -6,4 +6,6 @@ Figure 1. The shared vehicle control system configuration. [1]
 ## References
 [1] <http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/stamp/stamp.jsp?arnumber=6975894>
 
+Interesting findings, but how do the players manipulate the throttle and brake if it's only reading the player's hand inputs?
+
 * [[Home]]
