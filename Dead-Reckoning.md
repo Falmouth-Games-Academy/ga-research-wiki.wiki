@@ -1,0 +1,1 @@
+Dead-reckoning is the process of predicting a players position by knowing the current position, the movement speed of the player, the delta time and the previous position of the player from the last server update. This is used in online games to reduce the amount of data that the clients and servers have to transfer. This is deployed in most online games overwatch for example.
