@@ -1,5 +1,3 @@
-# The Future of AI
-
 ## What is AI?
 
 As the title suggests this paper gives a basic idea on what AI is and what it has to do with software.
