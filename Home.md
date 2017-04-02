@@ -32,7 +32,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [Benefits and risks of Artificial Intelligence](https://github.com/Falmouth-Games-Academy/ga-research-wiki/wiki/COMP130-AI:-Bene%EF%AC%81ts-and-risks-of-Arti%EF%AC%81cial-Intelligence)
 * [[A brain-computer interface for shared vehicle control on TORCS car racing game]]
 
-[[What is AI?]]
+*[[What is AI?]]
 ## COMP160: Software Engineering
 * [[Game Accessibility Guidelines]]
 * [[GPU Computing]]
