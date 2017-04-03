@@ -21,4 +21,6 @@ I think Sven one of the AI researchers also has a paper on this, but I'm not sur
 
 (Alastair Rayner) [This paper](http://ieeexplore.ieee.org/document/7276774/) has an interesting way of creating behavior trees for the game StarCraft it finds reoccurring action sequences done by expert players which is then used to create a behavior tree. The behavior tree was able to represent the large amount of information of the actions that the expert players performed in a compact way. 
 
+(Thomas EAsterbrook) DO you think this would be effective in all game scenarios or do you think it would only suit one style of play if this is the style that the pro players play? If it is loong at there actions and learning from them can it adapt to scenarios given the information it knows or does it need all of the information feed to it
+
 * [[Home]]
