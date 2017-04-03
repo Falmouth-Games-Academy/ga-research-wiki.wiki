@@ -11,6 +11,7 @@ Neural networks have been trained to play games like tic tac toe and checkers. W
 
 ### References
 [1]  H. A. Rowley, S. Baluja, and T. Kanade, “Neural network-based face detection,” IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 20, no. 1, pp. 23–38, Jan 1998.
+
 [2] K. Chellapilla and D. B. Fogel, “Evolution, neural networks, games, and intelligence,” Proceedings of the IEEE, vol. 87, no. 9, pp. 1471–1496, Sep 1999.
 
 * [[Home]]
