@@ -9,4 +9,6 @@ This is a great brain puzzler for anyone wanting to try and complete a brain tea
 Commments:
 (Dean Harland) Do you think Deepmind has reached its limit at playing GO? It did not win flawlessly against Lee Sedol. 
 
+(Emiljano Kurbiba) Yeah it did but I dont think its reached its limit, GO is a game of infinite possibilities the system can only improve on its intuition like functionalities.
+
 * [[Home]]
