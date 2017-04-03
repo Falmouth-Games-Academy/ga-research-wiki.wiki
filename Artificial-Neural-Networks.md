@@ -1,7 +1,7 @@
-A neural network is a form of AI learning using an interconnected group of nodes
+A neural network is a form of AI learning using an interconnected group of nodes. The links between the nodes are given a weighting that can be changed to alter how the algorithm will work.
 
 Applications include:
-* Pattern recognition - face identification and  object recognition
+* Pattern recognition - face identification and object recognition
 * Decision making - playing games like chess and tic-tac-toe
 * Datamining
 
