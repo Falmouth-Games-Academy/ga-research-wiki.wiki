@@ -6,3 +6,5 @@ Applications include:
 * Pattern recognition - face identification and  object recognition
 * Decision making - playing games like chess and tic-tac-toe
 * Datamining
+
+* [[Home]]
