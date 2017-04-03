@@ -13,4 +13,6 @@ Defences Using Puzzle is one that I looked at it gets the client to solve a puzz
 (Thomas Easterbrook) 
 Do you think simulating Ddos attacks could be used to prevent them. Looking at simulated Ddos attack and then comparing it to future attacks?
 
+(Alastair Rayner) Yeah the paper details how the DDoS effects the different layers, so knowing where the point of weaknesses are that can help prevent against future attacks.
+
 * [[Home]]
