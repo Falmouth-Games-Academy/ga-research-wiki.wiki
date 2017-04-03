@@ -25,6 +25,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Making the Mainstream Accessible: Redefining the Game.]]
 * [[A Quick Overview on How the Gaming Industry Has Adapted in Relation to the Hearing-Impaired Population.]]
 * [[Genetic Algorithm, A Form Of Evolutionary Algorithm]]
+* [[Artificial Neural Networks]]
 * [[A collection of A* pathfinding links]]
 * [[The history of digital facial replication including methods used and problems that arose]]
 * [[Can you program ethics into a self-driving car?]]
