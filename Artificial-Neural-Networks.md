@@ -7,4 +7,4 @@ Applications include:
 * Decision making - playing games like chess and tic-tac-toe
 * Datamining
 
-* [[Home]]
+[[Home]]
