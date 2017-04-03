@@ -10,5 +10,7 @@ Defences Using Puzzle is one that I looked at it gets the client to solve a puzz
 (Alastair Rayner) [Evaluation of DDoS Threat](http://ieeexplore.ieee.org/document/7778599/) This paper gives a good overall information about DDoS attacks and the way in which it affects networks. It goes into depth about simulating DDoS attacks and reviewing how it affects the different layers in the OSI/TCP-IP stack. It also reviews how different network topologies are effected by DDoS.
 [This paper](http://ieeexplore.ieee.org/document/7727096/) Goes into more detail about they different types of DDoS attacks, for example; Denial of sleep attack and UDP flood attack. It also goes into depth about detection and mitigation of a few of the DDoS attacks.
 
+(Thomas Easterbrook) 
+Do you think simulating Ddos attacks could be used to prevent them. Looking at simulated Ddos attack and then comparing it to future attacks?
 
 * [[Home]]
