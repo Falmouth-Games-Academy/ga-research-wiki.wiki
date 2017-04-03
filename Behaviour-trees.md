@@ -23,4 +23,6 @@ I think Sven one of the AI researchers also has a paper on this, but I'm not sur
 
 (Thomas EAsterbrook) DO you think this would be effective in all game scenarios or do you think it would only suit one style of play if this is the style that the pro players play? If it is loong at there actions and learning from them can it adapt to scenarios given the information it knows or does it need all of the information feed to it
 
+(thomas Easterbrook)http://www.gamasutra.com/blogs/ChrisSimpson/20140717/221339/Behavior_trees_for_AI_How_they_work.php This is is a cool blog about behaviour trees. It goes into detail about them and how they work. 
+
 * [[Home]]
