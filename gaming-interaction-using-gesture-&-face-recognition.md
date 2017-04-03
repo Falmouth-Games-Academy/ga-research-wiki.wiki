@@ -1,0 +1,1 @@
+interactive peripherals have come a long way from what they used to be and are being used In many things in the modern day. But there is still room for improvement and has the potential for people to have fully immersive game experiences as well as making facial recognition for security or something that could be clinical grade for physical therapy.
