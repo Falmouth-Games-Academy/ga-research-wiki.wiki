@@ -1,0 +1,1 @@
+Content coupling is a result of poor design. Content coupling is where an object depends on details stored in another object. For example, if a class needed to know the return value of a private function it would be considered to be content coupled. 
