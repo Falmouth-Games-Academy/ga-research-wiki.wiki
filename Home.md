@@ -33,6 +33,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[A brain-computer interface for shared vehicle control on TORCS car racing game]]
 * [[What is AI?]]
 * [[Blue Eyes technology]]
+* [All of Valves Publications/Research Papers](https://www.google.co.uk/search?q=site:valvesoftware.com/publications+site:valvesoftware.com/publications&gws_rd=cr,ssl&ei=FIvhWN_gFurMgAa8szk)
 
 ## COMP160: Software Engineering
 * [[Game Accessibility Guidelines]]
