@@ -25,3 +25,6 @@ The future of the internet relies heavily on security, this last paper describes
 
 [A Survey on Future Internet Security Architectures](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/xpls/icp.jsp?arnumber=7526334)
 
+(Warwick New)
+## Load Testing
+Many games suffer launch issues caused by overloading the servers see [Diablo 3](http://uk.pcmag.com/console-games-products/63755/news/server-login-problems-plague-diablo-3-launch-day). To deal with this it is common to hold open beta's although there are still cases of stress that may not be triggered in the small time scale of a beta to deal with this there are methods of emulating stress on the network like this [paper](http://ieeexplore.ieee.org/document/5617141/) suggests.
