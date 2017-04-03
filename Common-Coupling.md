@@ -1,0 +1,1 @@
+Common coupling is where objects have access to the same global data and read/write to the data.
