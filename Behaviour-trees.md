@@ -19,4 +19,6 @@ Also I read that you can [use random seeds in neural networks](https://www.resea
 It develops a behaviour tree for your AI on its own. 
 I think Sven one of the AI researchers also has a paper on this, but I'm not sure. does anyone know if he does? or if we were seeing cutting edge research from him in his guest lecture.
 
+(Alastair Rayner) [This paper](http://ieeexplore.ieee.org/document/7276774/) has an interesting way of creating behavior trees for the game StarCraft it finds reoccurring action sequences done by expert players which is then used to create a behavior tree. The behavior tree was able to represent the large amount of information of the actions that the expert players performed in a compact way. 
+
 * [[Home]]
