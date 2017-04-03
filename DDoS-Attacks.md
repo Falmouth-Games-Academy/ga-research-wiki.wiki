@@ -6,6 +6,8 @@ Defences Using Puzzle is one that I looked at it gets the client to solve a puzz
 Comments:
 (Dean Harland) Do you think we would need to have this type of authentication on the server?
 
+(Thomas Easterbrook) I think it is a bit much for a small scale game for school children but some form of authentication should be used or though I dont know which.
+
 (Maddie) [This paper](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/abstract/document/869381/) talks about using puzzles as well. It mentions two types, the first one involves the attacking computer solving a problem. This makes it devote some computational power to solving the problem so it can't make as many connection requests it doesn't stop the DDoS but it bottlenecks it a bit. Also it's only effective against DDoS's using connection protocols. The second is the Turing test defense where a question has to be answered by a human for the connection to be established.
 
 (Dean Harland)  [Anitspam](https://cseweb.ucsd.edu/~apitsill/papers/ndss10.pdf) I was looking at ways to stop botnets from disurpting servers and such and came along this interesting paper which like its name is about fighting spam with itself. Using a controlled enviroment they can have the botnet spam while they monitor it and then instantly create the needed template to counter it.
