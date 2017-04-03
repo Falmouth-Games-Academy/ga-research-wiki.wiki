@@ -6,4 +6,7 @@ This is a great brain puzzler for anyone wanting to try and complete a brain tea
 
 (Emiljano Kurbiba) God I love this research, in this article on [AlphaGO](https://www.theguardian.com/technology/2016/feb/16/demis-hassabis-artificial-intelligence-deepmind-alphago) by the guardian showcases DeepMind to achieve something akin to human intuition by playing the traditional Chinese game 'GO'. It's fascinating because this game is considered to have an infinite amount of combinations which is impossible for a system to logically plan ahead for right? Wrong, kinda. AlphaGO has beaten masters of this game several time & it is done so from the developers by including their own advanced reinforcement learning that deals with predictions of such. In a sense AlphaGO studies whats important on the board right at that very moment of playing rather than just using logic to beat a player 1 Million moves ahead of him, much like a human would once a move is placed.
 
+Commments:
+(Dean Harland) Do you think Deepmind has reached its limit at playing GO? It did not win flawlessly against Lee Sedol. 
+
 * [[Home]]
