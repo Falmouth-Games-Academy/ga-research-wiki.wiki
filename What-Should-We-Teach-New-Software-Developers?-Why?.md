@@ -8,4 +8,4 @@ Computer science education, Stroustrup argues, needs a standardised structure wi
 
 Stroustrup, B. (2010). _"What should we teach new software developers? Why?",_ Communications of the ACM, 53(1), 40. 
 
-* [[Home]]
+* [[Home]] 
