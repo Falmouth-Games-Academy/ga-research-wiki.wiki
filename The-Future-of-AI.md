@@ -14,11 +14,11 @@ This paper throws the idea of making AI that people can bond with is the only wa
 
 ## AI and its uses
 
-This paper tells of the future use for AI in disaster preventiona and economic stability.
+This paper tells of the future use for AI in disaster prevention and economic stability.
 
 [Current and future trends in AI](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/xpls/icp.jsp?arnumber=6684077)
 
-A paper about what NASa hopes to creat for future space exploration missions.
+A paper about what NASA hopes to create for future space exploration missions.
 
 [ The Future of AI in Space ](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/1667956/)
 
