@@ -30,7 +30,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[The history of digital facial replication including methods used and problems that arose]]
 * [[Can you program ethics into a self-driving car?|Can you program ethics into a self driving car]]
 * [[Dead Reckoning]]
-* [[Benefits and risks of Artificial Intelligence|COMP130 AI Benefits and risks of Artificial Intelligence]]
+* [[Benefits and risks of Artificial Intelligence|COMP130 AI Beneﬁts and risks of Artiﬁcial Intelligence]]
 * [[A brain-computer interface for shared vehicle control on TORCS car racing game]]
 * [[What is AI?|What is AI]]
 * [[Blue Eyes technology]]
