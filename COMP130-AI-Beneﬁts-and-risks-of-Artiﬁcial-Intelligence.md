@@ -19,5 +19,7 @@ example about such a thing, ” If you ask an obedient intelligent car to take y
 airport as fast as possible, it might get you there chased by helicopters and covered in
 vomit, doing not what you wanted but literally what you asked for.”[1].
 
-##References
+## References
 [1] [“Beneﬁts and risks of artiﬁcial intelligence.” [Online]. Available: https: //futureoﬂife.org/background/beneﬁts-risks-of-artiﬁcial-intelligence/](https: //futureoﬂife.org/background/beneﬁts-risks-of-artiﬁcial-intelligence)
+
+* [[home]]
