@@ -1,4 +1,4 @@
-AI: Beneﬁts and risks of Artiﬁcial Intelligence
+## AI: Beneﬁts and risks of Artiﬁcial Intelligence
 
 This article states two views on AI on how it can beneﬁt us greatly and also potentially
 be a risk as well. The article provides two points on how it could be dangerous, the ﬁrst
