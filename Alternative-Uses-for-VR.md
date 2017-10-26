@@ -1,4 +1,5 @@
 ##Swimming in VR
+
 Designing interfaces for specific applications has been a point of discussion for decades
 when it comes to computing, however with the recent boom in VR technology we’re
 beginning to see some very strange attempts to tackle new challenges. For example Fels’s
@@ -8,7 +9,9 @@ of pulleys to simulate water resistance on the legs before modelling input movem
 into a physics engine in the way of placing the player in an ocean. The idea of modelling
 the players movement into a physics engine for movement is an interesting experiment
 and given more time and resources One in which I would love to participate in.
+
 ##Using VR to control real world machines
+
 Another interesting use of VR is to control robots from a remote location. One team
 hoped to see if this could be done by using a robot to track the position of real world
 objects [2], before representing their position in a virtual environment. This environment
@@ -18,7 +21,9 @@ many interesting obstacles when it comes to making a seamless experience some of
 remain unresolved. Such as the fact that the machine in the paper was limited in speed
 when it came to mimicking movement and lacked the ability to consistently pick up
 objects.
+
 ##Using VR to aid in analysing data
+
 Coffey’s paper [3] puts forward the claim that volumetric data is useful in many fields
 relating to science and engineering and proposed the use of VR to easily and efficiently
 analyse such data. He goes on to do so by using a small representation of the the exterior
@@ -29,7 +34,9 @@ representations the exterior modal can almost be described as a library represen
 guiding the user to their position in the data whilst the real content is shown behind
 said modal. This method of interface could be extremely interesting to pursue especially
 when it comes to the best position of data around the user.
+
 ##VR in Human Robot relationship research
+
 Hagiwara used VR in a study to help a robot analyse human behaviours and gestures
 like waving in this paper [4]. The paper seems to use mimicry to attempt to teach
 the robot specific behaviours such as greeting and object manipulation effectively using
@@ -43,7 +50,9 @@ An interesting implication of this research is to allow people to influence the 
 them in VR using no more than their mind effectively allowing the user to have an even
 more seamless experience in using an interface in VR, or maybe one day giving the user
 fictitious super powers.
+
 ##Accessibility
+
 Thanks to park’s study[6], VR now may have a use in treating ParkinsonâĂŹs disease
 patients who suffer “Freezing of gait”. Freezing of gait is defined as an episodic inability to
 generate effective stepping. Medication has proved not to aid the condition so Park et al
