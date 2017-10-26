@@ -1,4 +1,4 @@
-Case Study: AudioQuake
+## Case Study: AudioQuake
 
 Quake [1] is one of the first FPS mainstream games to be adapted to suit the visually impaired, in the form of AudioQuake, which uses an auditory interface [2]. The creators were keen to not only enable basic game play, but ensure blind users could participate online and in the building of their own level maps.
 
