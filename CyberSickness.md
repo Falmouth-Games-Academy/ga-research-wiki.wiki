@@ -8,5 +8,18 @@ An interesting paper which talks about the various causes of cyber sickness/simu
 so when a users is moving quickly in cyber space though a slower increase of speed over time followed by deceleration they claim makes the experience even more uncomfortable for a lot of users.
 
 ### Degree of Control
+This covers any movement of the camera that the player didn't make, so taking the users ability to control the camera can increase the feelings of cyber sickness for the user but they also talk about how having an avatar that foreshadows these camera changes can help reduce this.
+
+### Duration use time
+This one should surprise anyone, that the longer you use VR equipment the more cyber sickness will increase. So having a method of pausing the game can help to give users a chance to relax and recover if they start to feel any discomfort.
+
+### Field of View
+This area is mostly to do with manipulating the camera FOV which causes unnatural movement for the user can lead to discomfort.
+
+### Jumping movements
+This is one most of us have felt, when your avatar in the game is moving but you are standing still. This can be avoided by using teleportation or they suggest having the user actually jump.
+
+### Latency
+So obviously this is the big one that gets talked about, I won't talk a lot about it since we already have a [[page on latency.|Latency]] Just so I can say I covered it if there is a delay between the users movements and what they see on screen it can quickly start to cause cyber sickness. 
 
 * [[Home]]
