@@ -6,33 +6,33 @@ Students, this is **your** wiki! Feel free to add, organise, edit and remove mat
 
 If you do not have permission to edit this wiki, please contact Ed or Michael via email or Slack.
 
-* [[How to format a wiki :^)]]
+* [[How to format a wiki :^)|How to format a wiki]]
 ## COMP110: Principles of Computing
 
 * [[Main page|Principles-Of-Computing]]
 * [[A Fast Procedure for Computing the Distance Between Complex Objects in Three Dimensional Space]]
 * [[Experimental Investigations of the Utility of Detailed Flowcharts in Programming]]
-* [[Global Variables Harmful?]]
+* [[Global Variables Harmful?|Global Variables Harmful]]
 * [[Go To Statement Considered Harmful]]
-* [[How are these linked?]]
+* [[How are these linked?|How are these linked]]
 * [[Language Protection by Trademark Ill advised]]
-* [[When does a physical system compute?]]
+* [[When does a physical system compute?|When does a physical system compute]]
 
 ## COMP130: Game Architecture 
 * [[When and Why Your Code Starts to Smell Bad.]]
-* [[What Should We Teach New Software Developers? Why?]]
+* [[What Should We Teach New Software Developers? Why?|What Should We Teach New Software Developers]]
 * [[GPU Computing]]
-* [[Making the Mainstream Accessible: Redefining the Game.]]
+* [[Making the Mainstream Accessible: Redefining the Game.|Making the Mainstream Accessible Redefining the Game]]
 * [[A Quick Overview on How the Gaming Industry Has Adapted in Relation to the Hearing-Impaired Population.]]
 * [[Genetic Algorithm, A Form Of Evolutionary Algorithm]]
 * [[Artificial Neural Networks]]
-* [[A collection of A* pathfinding links]]
+* [[A collection of A* pathfinding links|A collection of A star pathfinding links]]
 * [[The history of digital facial replication including methods used and problems that arose]]
-* [[Can you program ethics into a self-driving car?]]
+* [[Can you program ethics into a self-driving car?|Can you program ethics into a self driving car]]
 * [[Dead Reckoning]]
-* [Benefits and risks of Artificial Intelligence](https://github.com/Falmouth-Games-Academy/ga-research-wiki/wiki/COMP130-AI:-Bene%EF%AC%81ts-and-risks-of-Arti%EF%AC%81cial-Intelligence)
+* [[Benefits and risks of Artificial Intelligence|COMP130 AI Benefits and risks of Artificial Intelligence]]
 * [[A brain-computer interface for shared vehicle control on TORCS car racing game]]
-* [[What is AI?]]
+* [[What is AI?|What is AI]]
 * [[Blue Eyes technology]]
 * [All of Valves Publications/Research Papers](https://www.google.co.uk/search?q=site:valvesoftware.com/publications+site:valvesoftware.com/publications&gws_rd=cr,ssl&ei=FIvhWN_gFurMgAa8szk)
 
@@ -48,6 +48,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Controls]]
 * [[Latency]]
 * [[VR and its practical applications]]
+* [[Cyber and Simulation Sickness|CyberSickness]]
 
 ## COMP220: Graphics and Simulation
 
