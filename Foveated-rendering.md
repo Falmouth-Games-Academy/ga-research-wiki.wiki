@@ -2,3 +2,5 @@ Foveated rendering is a performance optimisation technique where only the centra
 
 1. http://research.nvidia.com/sites/default/files/pubs/2017-09_Latency-Requirements-for//a25-albert.pdf
 
+* [[Home]]
+
