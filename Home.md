@@ -49,6 +49,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Latency]]
 * [[VR and its practical applications]]
 * [[Cyber and Simulation Sickness|CyberSickness]]
+* [[Foveated Rendering]]
 
 ## COMP220: Graphics and Simulation
 
