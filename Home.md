@@ -50,7 +50,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[VR and its practical applications]]
 * [[Cyber and Simulation Sickness|CyberSickness]]
 * [[Foveated Rendering]]
-
+* [[Real Virtuality]]
 ## COMP220: Graphics and Simulation
 
 * [[Main page|Graphics-And-Simulation]]
