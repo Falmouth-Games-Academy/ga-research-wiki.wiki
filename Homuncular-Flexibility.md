@@ -14,4 +14,4 @@ This would require more sensors around the body, such as on the ankle to detect 
 [2] [[Neuroplasticity in vision dysfunction|http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/5109280/]]
 [3] [[BBC Horizon Seeing is Believing|http://www.bbc.co.uk/programmes/p00bmcy3/player]]
 
-*[[Home]]
+* [[Home]]
