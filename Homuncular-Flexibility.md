@@ -13,3 +13,5 @@ This would require more sensors around the body, such as on the ankle to detect 
 [1] [[Homuncular Flexibility in Virtual Reality.|http://web.b.ebscohost.com.ezproxy.falmouth.ac.uk/ehost/detail/detail?vid=0&sid=ed42a068-ff3f-4823-a7fd-e4c5a7d79f8d%40sessionmgr120&bdata=JnNpdGU9ZWhvc3QtbGl2ZQ%3d%3d#db=ufh&AN=102884181]]
 [2] [[Neuroplasticity in vision dysfunction|http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/5109280/]]
 [3] [[BBC Horizon Seeing is Believing|http://www.bbc.co.uk/programmes/p00bmcy3/player]]
+
+*[[Home]]
