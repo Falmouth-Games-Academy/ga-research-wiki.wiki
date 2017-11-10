@@ -5,7 +5,7 @@ Kovarova and Maros researched the use of smart phones as an input device in VR g
 A potential issue is that Kovarova and Maros do not look at issues such as latency.  Latency issues can break a player's sense of presence in the game. Therefore, any potential latency issues with using the smart phone could affect the player's VR experience.  
 
 
-###References
+### References
 [Meehan](http://ieeexplore.ieee.org/document/1191132/)    
 [Mentzelopoulos](http://ieeexplore.ieee.org/document/7363283/)  
 [McArthur](http://dl.acm.org/citation.cfm?id=1570471)  
