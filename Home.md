@@ -51,6 +51,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Cyber and Simulation Sickness|CyberSickness]]
 * [[Foveated Rendering]]
 * [[Real Virtuality]]
+* [[Homuncular Flexibility]]
 ## COMP220: Graphics and Simulation
 
 * [[Main page|Graphics-And-Simulation]]
