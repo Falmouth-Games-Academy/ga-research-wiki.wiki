@@ -53,7 +53,7 @@ fictitious super powers.
 
 ## Using VR for Clinical Purposes
 
-Since 2012 there has been an explosion of interest in Virtual Reality mostly in the video games industry, however there are now many applications for it within the clinical world. Researchers have found that if they immerse burn victims into icy environments in VR it actually helps numb the pain, known as Snow-World. They have also started using VR for medical training and educational purposes, as it is a lot more cost effective than actually carrying out the procedures or other methods of training.  Training in VR allows physicians a risk free environment for practicing potentially life saving procedures, especially uncommon ones. The University of Southern California Institute for Creative technologies has an entire division dedicated to conducting research into new areas of medical virtual reality. 
+Since 2012 there has been an explosion of interest in Virtual Reality mostly in the video games industry, however there are now many applications for it within the clinical world. Researchers have found that if they immerse burn victims into icy environments in VR it actually helps numb the pain, known as Snow-World. They have also started using VR for medical training and educational purposes, as it is a lot more cost effective than actually carrying out the procedures or other methods of training.  Training in VR allows physicians a risk free environment for practicing potentially life saving procedures, especially uncommon ones. The University of Southern California Institute for Creative technologies has an entire division dedicated to conducting research into new areas of medical virtual reality [7]. 
 
 ## Accessibility
 
@@ -87,5 +87,6 @@ Applications, vol. 33, pp. 18–23, Sept 2013.
 treadmill control interface for gait assessment of patients with parkinson’s disease,”
 in 2011 IEEE International Conference on Rehabilitation Robotics, pp. 1–5, June
 2011.
+[7] Senson, A. (2017). Virtual Reality In Healthcare: Where’s The Innovation?. [online] TechCrunch. Available at: https://techcrunch.com/2015/09/16/virtual-reality-in-healthcare-wheres-the-innovation/ [Accessed 11 Nov. 2017].
 
 * [[Home]]
