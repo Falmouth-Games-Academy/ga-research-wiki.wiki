@@ -51,6 +51,10 @@ them in VR using no more than their mind effectively allowing the user to have a
 more seamless experience in using an interface in VR, or maybe one day giving the user
 fictitious super powers.
 
+## Using VR for Clinical Purposes
+
+Since 2012 there has been an explosion of interest in Virtual Reality mostly in the video games industry, however there are now many applications for it within the clinical world. Researchers have found that if they immerse burn victims into icy environments in VR it actually helps numb the pain, known as Snow-World. They have also started using VR for medical training and educational purposes, as it is a lot more cost effective than actually carrying out the procedures or other methods of training.  Training in VR allows physicians a risk free environment for practicing potentially life saving procedures, especially uncommon ones. The University of Southern California Institute for Creative technologies has an entire division dedicated to conducting research into new areas of medical virtual reality. 
+
 ## Accessibility
 
 Thanks to park’s study[6], VR now may have a use in treating ParkinsonâĂŹs disease
