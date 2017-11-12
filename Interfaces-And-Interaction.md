@@ -19,4 +19,8 @@ Key Element 3: Sensory Feedback, this discusses the importance of providing feed
 
 Key Element 4: Interactivity, this explained the importance of interactivity, without it a VR experience would be null, and while the writers explained that you do not need 3D graphics for interactivity it got me exploring more and more ways of achieving immersion. 
 
+## Developing VR and AR applications
+
+A link to how VR and AR integrates into Unity and Unreal Engine can be found [here](https://github.com/Falmouth-Games-Academy/ga-research-wiki/wiki/VR-AR-Development-integration).
+
 * [[Home]]
