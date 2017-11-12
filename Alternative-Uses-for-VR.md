@@ -65,6 +65,8 @@ stimuli in the the form of VR. The treadmill reacts based on the users movement 
 the user to move at their own speed. The implication that VR can be used in walking
 therapy in order to help patients learn to walk without consistently thinking about every
 move, may possibly reduce recovery time in many life changing conditions.
+
+Another interesting breakthrough in terms of accessibility, is the ability for users who have motor control issues or do not have full control of their upper limbs to take part in the gaming experience when paired with a 'hands-free' device such as a Kinect [8].
 References
 [1] S. Fels, Y. Kinoshita, T. pei Grace Chen, Y. Takama, S. Yohanan, A. Gadd,
 S. Takahashi, and K. Funahashi, “Swimming across the pacific: a vr swimming
@@ -88,5 +90,7 @@ treadmill control interface for gait assessment of patients with parkinson’s d
 in 2011 IEEE International Conference on Rehabilitation Robotics, pp. 1–5, June
 2011.
 [7] Senson, A. (2017). Virtual Reality In Healthcare: Where’s The Innovation?. [online] TechCrunch. Available at: https://techcrunch.com/2015/09/16/virtual-reality-in-healthcare-wheres-the-innovation/ [Accessed 11 Nov. 2017].
+
+[8]Oskoei, M.A. and Hu, H., 2009, December. Application of feature tracking in a vision based human machine interface for Xbox. In Robotics and Biomimetics (ROBIO), 2009 IEEE International Conference on (pp. 1738-1743). IEEE.
 
 * [[Home]]
