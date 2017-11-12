@@ -67,6 +67,7 @@ therapy in order to help patients learn to walk without consistently thinking ab
 move, may possibly reduce recovery time in many life changing conditions.
 
 Another interesting breakthrough in terms of accessibility, is the ability for users who have motor control issues or do not have full control of their upper limbs to take part in the gaming experience when paired with a 'hands-free' device such as a Kinect [8].
+
 References
 [1] S. Fels, Y. Kinoshita, T. pei Grace Chen, Y. Takama, S. Yohanan, A. Gadd,
 S. Takahashi, and K. Funahashi, “Swimming across the pacific: a vr swimming
