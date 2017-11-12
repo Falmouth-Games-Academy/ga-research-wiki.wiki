@@ -52,6 +52,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Foveated Rendering]]
 * [[Real Virtuality]]
 * [[Homuncular Flexibility]]
+*[[VR AR Development integration]]
 ## COMP220: Graphics and Simulation
 
 * [[Main page|Graphics-And-Simulation]]
