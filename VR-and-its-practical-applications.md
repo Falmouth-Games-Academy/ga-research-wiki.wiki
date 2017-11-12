@@ -41,5 +41,9 @@ This paper shows another use for VR, the study of archeology. The VR headset is 
 
 [Web link](http://doi.acm.org/10.1145/2617841.2617845)
 
+## Paper 6
+### A Virtual Nursing Simulator with Haptic Feedback for Nasotracheal Suctioning
+This paper talks about how nurses are now using virtual reality to learn how to work properly. They have designed a system that gives nursing students the opportunity to develop the necessary psychomotor skills to do the nasotracheal suctioning procedure. 19 out of 27 students found it helpful. Obviously it has a few bugs but over time virtual reality will become the normal way to teach things I reckon as it can save so much time and money. The device made for this used haptic feedback on their hands which applied a force to simulate real life. Getting positional information and feeling the forces is one of the only things to let this down. In the future they could expand this out for more medical students so they can practice lots of things which keeps everyone safe and if they mess up they can just have another try.
 
+[Web link](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/xpls/icp.jsp?arnumber=4058440)
 * [[Home]]
