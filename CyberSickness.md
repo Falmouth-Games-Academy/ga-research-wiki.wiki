@@ -4,8 +4,14 @@
 
 An interesting paper which talks about the various causes of cyber sickness/simulator sickness outside of just latency. Some of the areas covered within this paper are 
 
+##[From driving simulation to virtual reality] (https://dl-acm-org.ezproxy.falmouth.ac.uk/citation.cfm?id=2620721&CFID=1001668982&CFTOKEN=57363189) - M
+
+Another interesting paper which talks about "Simulation Sickness", especially with regard to racing games/simulations. - M
+
 ### Acceleration 
 so when a users is moving quickly in cyber space though a slower increase of speed over time followed by deceleration they claim makes the experience even more uncomfortable for a lot of users.
+
+Kemeny describes the problem with acceleration as "the visual-vestibular conflict". Essentially saying that the difference in what the player sees and what the player feels is what causes sickness to occur. For example in a racing game where the player is moving very quickly, they see that they are moving quickly but do not feel the forces that the body expects from the speed occurring in the game which causes an in-balance in the body and leads to "Simulation Sickness". - M
 
 ### Degree of Control
 This covers any movement of the camera that the player didn't make, so taking the users ability to control the camera can increase the feelings of cyber sickness for the user but they also talk about how having an avatar that foreshadows these camera changes can help reduce this.
