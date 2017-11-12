@@ -66,7 +66,7 @@ the user to move at their own speed. The implication that VR can be used in walk
 therapy in order to help patients learn to walk without consistently thinking about every
 move, may possibly reduce recovery time in many life changing conditions.
 
-Another interesting breakthrough in terms of accessibility, is the ability for users who have motor control issues or do not have full control of their upper limbs to take part in the gaming experience when paired with a 'hands-free' device such as a Kinect [8].
+Another interesting breakthrough in terms of accessibility, is the ability for users who have motor control issues or do not have full control of their upper limbs to take part in the gaming experience when paired with a 'hands-free' device such as a Kinect [8]. It could also be used to help them to experience things they otherwise would not have access to.
 
 ## References
 [1] S. Fels, Y. Kinoshita, T. pei Grace Chen, Y. Takama, S. Yohanan, A. Gadd,
