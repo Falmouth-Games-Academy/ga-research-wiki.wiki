@@ -28,4 +28,9 @@ This is one most of us have felt, when your avatar in the game is moving but you
 ### Latency
 So obviously this is the big one that gets talked about, I won't talk a lot about it since we already have a [[page on latency.|Latency]] Just so I can say I covered it if there is a delay between the users movements and what they see on screen it can quickly start to cause cyber sickness. 
 
+### Sensory Overload
+Another cause of cyber sickness is sensory overload. This is when there are too many sensory outputs for the game that play at the same time or within very close proximity to each other. The issue occurs when these outputs give the player varying messages. The brain can't interpret the true source and becomes disorientated. A multimodal design [1] could cause this if implemented in an incorrect way. 
+
+[1] Rosa, N.E., Werkhoven, P.J. and Hürst, W.O., 2016. (Re-) examination of multimodal augmented reality. In MVAR'16: Proceedings of the 2016 workshop on Multimodal Virtual and Augmented Reality. ACM.
+
 * [[Home]]
