@@ -6,6 +6,8 @@ The rubber hand experiment, and example of which can be seen on BBC's Horizon [2
 
 Homuncular flexibility is similar to that of neuroplasticity, where the brain is able to make new connections between their senses, e.g. what they're seeing and what they're feeling [3]. So long as as there is sensory feedback within VR, the brain is then able to disassociate their real limbs and embody those in the game. 
 
+Another interesting phenomenon that is part of Homuncular Flexibility is the idea that humans are tool users. That is to say when a human is given a tool, their brain remaps their 'far-space' as 'near-space'. That is to say, the tool becomes part of their body. It becomes an extension of their limb rather than a foreign body attached to their arm [4].
+
 From this I believe that complete immersion can be had when each of the body parts is accounted for, and not necessarily in a realistic manner. For example, if you look down in many VR games, you see nothing. Although the brain can associate a feeling with the presence of another object, it cannot ignore the sense that there should be something below them. This could be realistic legs, or even animal legs of a similar construction, which move in reaction to the player.
 
 This would require more sensors around the body, such as on the ankle to detect leg movement, or on the fingers.
@@ -13,5 +15,6 @@ This would require more sensors around the body, such as on the ankle to detect 
 [1] [[Homuncular Flexibility in Virtual Reality.|http://web.b.ebscohost.com.ezproxy.falmouth.ac.uk/ehost/detail/detail?vid=0&sid=ed42a068-ff3f-4823-a7fd-e4c5a7d79f8d%40sessionmgr120&bdata=JnNpdGU9ZWhvc3QtbGl2ZQ%3d%3d#db=ufh&AN=102884181]]
 [2] [[Neuroplasticity in vision dysfunction|http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/5109280/]]
 [3] [[BBC Horizon Seeing is Believing|http://www.bbc.co.uk/programmes/p00bmcy3/player]]
+[4] Won, A.S., Bailenson, J., Lee, J. and Lanier, J., 2015. Homuncular flexibility in virtual reality. Journal of Computer‐Mediated Communication, 20(3), pp.241-259.
 
 * [[Home]]
