@@ -53,6 +53,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Real Virtuality]]
 * [[Homuncular Flexibility]]
 * [[VR AR Development integration]]
+* [[Risks with VR]]
 
 ## COMP220: Graphics and Simulation
 
