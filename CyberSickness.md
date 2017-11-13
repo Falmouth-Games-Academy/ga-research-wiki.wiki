@@ -31,6 +31,18 @@ So obviously this is the big one that gets talked about, I won't talk a lot abou
 ### Sensory Overload
 Another cause of cyber sickness is sensory overload. This is when there are too many sensory outputs for the game that play at the same time or within very close proximity to each other. The issue occurs when these outputs give the player varying messages. The brain can't interpret the true source and becomes disorientated. A multimodal design [1] could cause this if implemented in an incorrect way. 
 
+
+For more on cyber sickness and motion sickness see [2,3,4].
+
 [1] Rosa, N.E., Werkhoven, P.J. and Hürst, W.O., 2016. (Re-) examination of multimodal augmented reality. In MVAR'16: Proceedings of the 2016 workshop on Multimodal Virtual and Augmented Reality. ACM.
+[2] A. S. Fernandes and S. K. Feiner, “Combating vr sickness through subtle dynamic
+field-of-view modification,” in 3D User Interfaces (3DUI), 2016 IEEE Symposium
+on. IEEE, 2016, pp. 201–210.
+[3] L. J. Hettinger and G. E. Riccio, “Visually induced motion sickness in virtual
+environments,” Presence: Teleoperators & Virtual Environments, vol. 1, no. 3, pp.
+306–310, 1992.
+[4]S. von Mammen, A. Knote, and S. Edenhofer, “Cyber sick but still having fun,”
+in Proceedings of the 22nd ACM Conference on Virtual Reality Software and
+Technology. ACM, 2016, pp. 325–326.
 
 * [[Home]]
