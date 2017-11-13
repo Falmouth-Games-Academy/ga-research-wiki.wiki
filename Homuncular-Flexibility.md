@@ -14,11 +14,15 @@ This would require more sensors around the body, such as on the ankle to detect 
 
 Using VR users can ask themselves this question” What if you could become a bat—your arms acting as wings allowing you to fly through the night sky?” this already links towards the use of virtual environments and helping with crisis management allowing workers to take up this space virtually. This paper looked at how much they could push the use of an avatar, such as making the user become a lobster and making them control the lobster’s extra arms. The applications of this are immense such as using this technology to create mechanical suits to allow people to move easier and more efficiently. Although humans are creatures that use their mediated senses this means that using these new avatars and say new limbs, the change in appearance also changes the self of the person controlling the avatar. Such as when participants using an avatar with three limbs instead of two could hit more targets because they learned to control this new third limb.[5]
 
+Homuncular Flexibility also transfers the other way, where amputees can remap the image of their body, however they can experience something called Phantom Limb Pain, where they still feel sensation, normally pain, originating from where their limb used to be, however VR has been used to try and treat this condition my mapping on a virtual limb to the user, and it has been found that reduced the pain felt by 86%[6]
+
+
 [1] [[Homuncular Flexibility in Virtual Reality.|http://web.b.ebscohost.com.ezproxy.falmouth.ac.uk/ehost/detail/detail?vid=0&sid=ed42a068-ff3f-4823-a7fd-e4c5a7d79f8d%40sessionmgr120&bdata=JnNpdGU9ZWhvc3QtbGl2ZQ%3d%3d#db=ufh&AN=102884181]]
 [2] [[Neuroplasticity in vision dysfunction|http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/5109280/]]
 [3] [[BBC Horizon Seeing is Believing|http://www.bbc.co.uk/programmes/p00bmcy3/player]]
 [4] Won, A.S., Bailenson, J., Lee, J. and Lanier, J., 2015. Homuncular flexibility in virtual reality. Journal of Computer‐Mediated Communication, 20(3), pp.241-259.
 [5]Won, A.S., Bailenson, J., Lee, J. and Lanier, J., 2015. Homuncular flexibility in virtual reality. Journal of Computer‐Mediated Communication, 20(3), pp.241-259.
+[6] Wake, N., Sano, Y., Oya, R., Sumitani, M., Kumagaya, S.I. and Kuniyoshi, Y., 2015, April. Multimodal virtual reality platform for the rehabilitation of phantom limb pain. In Neural Engineering (NER), 2015 7th International IEEE/EMBS Conference on (pp. 787-790). IEEE.
 
 
 * [[Home]]
