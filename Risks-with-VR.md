@@ -18,3 +18,4 @@ Mobile augmented reality has inherent physical risks as well. Any technology tha
 
 [Oculus safety manual](https://www.oculus.com/legal/health-and-safety-warnings/) is worth considering.
 
+* [[Home]]
