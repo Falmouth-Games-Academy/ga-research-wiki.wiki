@@ -54,6 +54,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Homuncular Flexibility]]
 * [[VR AR Development integration]]
 * [[Risks with VR]]
+* [[Heuristic evaluation of VR applications]]
 
 ## COMP220: Graphics and Simulation
 
