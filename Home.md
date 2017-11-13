@@ -58,7 +58,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Heuristic evaluation of VR applications]]
 * [[How could AR VR technologies possibly change our future?]]
 * [[Content will decide the future of VR and AR.]]
-
+* [[Virtuality and reality in MMR]]
 ## COMP220: Graphics and Simulation
 
 * [[Main page|Graphics-And-Simulation]]
