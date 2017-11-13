@@ -49,11 +49,11 @@ boom in VR affect such research? One paper by L´ecuyer [5] aims to answer this 
 An interesting implication of this research is to allow people to influence the world around
 them in VR using no more than their mind effectively allowing the user to have an even
 more seamless experience in using an interface in VR, or maybe one day giving the user
-fictitious super powers.
+fictitious super powers. The idea of getting super-powers while tantalising could produce dangerous outcomes for the users. Studies show that consumers, after experiencing superman like powers are more likely to act altruistically[11]. Superficially this may seem heroic and desirable, but if consumers of VR put themselves in dangerous positions due to a false sense of grandeur, this will endanger lives.
 
 ## Using VR for Clinical Purposes
 
-Since 2012 there has been an explosion of interest in Virtual Reality mostly in the video games industry, however there are now many applications for it within the clinical world. Researchers have found that if they immerse burn victims into icy environments in VR it actually helps numb the pain, known as Snow-World. They have also started using VR for medical training and educational purposes, as it is a lot more cost effective than actually carrying out the procedures or other methods of training.  Training in VR allows physicians a risk free environment for practicing potentially life saving procedures, especially uncommon ones. The University of Southern California Institute for Creative technologies has an entire division dedicated to conducting research into new areas of medical virtual reality [7]. 
+Since 2012 there has been an explosion of interest in Virtual Reality mostly in the video games industry, however there are now many applications for it within the clinical world. Researchers have found that if they immerse burn victims into icy environments in VR it actually helps numb the pain, known as Snow-World. They have also started using VR for medical training and educational purposes, as it is a lot more cost effective than actually carrying out the procedures or other methods of training.  Training in VR allows physicians a risk free environment for practicing potentially life saving procedures, especially uncommon ones. The University of Southern California Institute for Creative technologies has an entire division dedicated to conducting research into new areas of medical virtual reality [7]. While there are uses for clinical purposes, there are significant risks to users of VR. For example, studies were done by Rizzo, Albert A and Wiederhold, MD and Buckwalter, J Galen[9] show risks to one's mental health. Also, research by Hershfield, Hal E et al[10]. Show that VR can influence the long-term behavioural patterns of the users. I argue that there are some clinical uses of VR, medical professionals need to remain cautious when applying it as a treatment.
 
 ## Accessibility
 
@@ -93,5 +93,17 @@ in 2011 IEEE International Conference on Rehabilitation Robotics, pp. 1–5, Jun
 [7] Senson, A. (2017). Virtual Reality In Healthcare: Where’s The Innovation?. [online] TechCrunch. Available at: https://techcrunch.com/2015/09/16/virtual-reality-in-healthcare-wheres-the-innovation/ [Accessed 11 Nov. 2017].
 
 [8]Oskoei, M.A. and Hu, H., 2009, December. Application of feature tracking in a vision based human machine interface for Xbox. In Robotics and Biomimetics (ROBIO), 2009 IEEE International Conference on (pp. 1738-1743). IEEE.
+
+[9]A. A. Rizzo, M. Wiederhold, and J. G. Buckwalter, “Basic issues in the use of
+virtual environments for mental health applications,” Studies in health technology
+and informatics, pp. 21–42, 1998.
+
+[10]H. E. Hershfield, D. G. Goldstein, W. F. Sharpe, J. Fox, L. Yeykelis,
+L. L. Carstensen, and J. N. Bailenson, “Increasing saving behavior through
+age-progressed renderings of the future self,” Journal of Marketing Research, vol. 48,
+no. SPL, pp. S23–S37, 2011.
+
+[11] R. S. Rosenberg, S. L. Baughman, and J. N. Bailenson, “Virtual superheroes: Using superpowers in virtual reality to encourage prosocial behavior,” PloS one, vol. 8,
+no. 1, p. e55003, 2013.
 
 * [[Home]]
