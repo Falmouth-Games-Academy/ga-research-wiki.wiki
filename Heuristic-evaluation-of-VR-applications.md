@@ -1,4 +1,4 @@
-Alistair Sutcliffe and Brian Gault ([online] - http://ai2-s2-pdfs.s3.amazonaws.com/0c4c/83a3732e6aa8264a69e8394334ea10f97d9f.pdf, 13/11/17) present 12 heuristics tailored towards the evaluation of virtual reality usability and presence issues;
+Alistair Sutcliffe and Brian Gault (Sutcliffe, A. and Gault, B., 2004. Heuristic evaluation of virtual reality applications. Interacting with computers, 16(4), pp.831-849.) present 12 heuristics tailored towards the evaluation of virtual reality usability and presence issues;
 
 1) Natural Engagement: User should feel like they would in a real world
 2) Compatibility with the users task and domain: The behaviour of objects should be like their real world behaviour
