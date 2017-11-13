@@ -18,4 +18,6 @@ Mobile augmented reality has inherent physical risks as well. Any technology tha
 
 [Oculus safety manual](https://www.oculus.com/legal/health-and-safety-warnings/) is worth considering.
 
+[One paper](http://ieeexplore.ieee.org.ezproxy.falmouth.ac.uk/document/7131695/) suggests that it is the manufacturers responsibility to educate the people who buy and use these devices of the hazards, perhaps using mandatory training games so they will learn the hazards before stepping out into the real world. 
+
 * [[Home]]
