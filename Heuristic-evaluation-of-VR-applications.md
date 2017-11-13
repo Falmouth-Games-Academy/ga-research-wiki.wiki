@@ -13,6 +13,11 @@ Alistair Sutcliffe and Brian Gault present 12 heuristics tailored towards the ev
 11) Clear turn - taking: System initiative should be clear
 12) Sense of presence: Users engagement should be as natural as possible
 
-Most of these heuristics state that to increase the usability rating of a virtual reality game or application the movement in the virtual world as well as the character the user takes control of should feel and look as close to real life as possible.
+Most of these heuristics state that to increase the usability rating of a virtual reality game or application the movement in the virtual world as well as the character the user takes control of should feel and look as close to real life as possible.[2]
+
+Many papers who source Sutcliffe and Gault pick and choose heuristics that apply to their application, with only one paper using them to their full extent.[2] 
+
 
 (Sutcliffe, A. and Gault, B., 2004. Heuristic evaluation of virtual reality applications. Interacting with computers, 16(4), pp.831-849.) [online](http://ai2-s2-pdfs.s3.amazonaws.com/0c4c/83a3732e6aa8264a69e8394334ea10f97d9f.pdf)
+
+[2]Hvannberg, E.T., Halldórsdóttir, G. and Rudinsky, J., 2012, October. Exploitation of heuristics for virtual environments. In Proceedings of the 7th Nordic Conference on Human-Computer Interaction: Making Sense Through Design (pp. 308-317). ACM.
