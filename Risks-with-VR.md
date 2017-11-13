@@ -16,3 +16,5 @@ Conduct](http://journal.frontiersin.org/article/10.3389/frobt.2016.00003/full). 
 
 Mobile augmented reality has inherent physical risks as well. Any technology that divides the users attention from the world around them, risks placing the user in danger. There are special cases, such as satellite guidance systems in cars, however mobile phone calls are not permitted. With the emerging mobile augmented reality market I predict seeing a lot more people walking into lampposts soon.
 
+[Oculus safety manual](https://www.oculus.com/legal/health-and-safety-warnings/) is worth considering.
+
