@@ -56,6 +56,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Risks with VR]]
 * [[Heuristic evaluation of VR applications]]
 * [[How could AR VR technologies possibly change our future?]]
+* [[Content will decide the future of VR and AR.]]
 
 ## COMP220: Graphics and Simulation
 
