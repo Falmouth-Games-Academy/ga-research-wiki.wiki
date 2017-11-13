@@ -48,6 +48,7 @@ If you do not have permission to edit this wiki, please contact Ed or Michael vi
 * [[Controls]]
 * [[Latency]]
 * [[VR and its practical applications]]
+* [[Immersion and Embodiment]]
 * [[Cyber and Simulation Sickness|CyberSickness]]
 * [[Foveated Rendering]]
 * [[Real Virtuality]]
