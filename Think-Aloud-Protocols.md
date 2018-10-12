@@ -9,4 +9,10 @@ There are several factors the researcher should adhere to in order to ensure goo
 * Interference from the researcher should come only to reinforce the objectives of the protocol if the user stops talking.
 * It is good practice to record the experience with an audio or video tape. The researcher can then review the protocol with the user as soon as possible after the actual think aloud session to avoid unnecessary interpretation. This would be considered a Retrospective Think Aloud Protocol opposed to just a Concurrent Think Aloud Protocol.
 
+### Sources
+[1] Thinking aloud: reconciling theory and practice.
+https://ieeexplore.ieee.org/abstract/document/867942
+[2] Retrospective vs. concurrent think-aloud protocols: Testing the usability of an online library catalogue.
+https://www.tandfonline.com/doi/abs/10.1080/0044929031000
+
 * [[Home]]
