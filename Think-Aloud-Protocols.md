@@ -1,7 +1,7 @@
 ### Description
-A Think Aloud Protocol is a method in which a researcher watches a user use an application or interface whilst the user verbalises their thought processes.
+A Think Aloud Protocol is a method in which a researcher watches a user use an application or interface whilst the user verbalises their thought processes [1].
 
-There are several factors the researcher should adhere to in order to ensure good results: 
+There are several factors the researcher should adhere to in order to ensure good results [2]: 
 
 * The researcher should make sure the user feels at ease with the environment they are in.
 * The situation should focus on the task with the researcher interfering as little as possible with the users' thought process to avoid influencing its course of action.
